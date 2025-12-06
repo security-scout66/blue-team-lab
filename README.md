@@ -1,2 +1,2 @@
 # blue-team-lab
-Reproducible home QEMU SOC labs using various Linux distributives and SIEM/EDR/IDS tools
+Reproducible home QEMU SOC labs using various Linux distributions and SIEM/EDR/IDS tools
